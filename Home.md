@@ -1,3 +1,3 @@
 Welcome to the 60W-20V-Buck-Converter-in-CCM wiki!
 
-[Test page](https://github.com/ambibayangos/60W-20V-Buck-Converter-in-CCM/wiki/Test-page)
+Please have a look at the `Issues` to look at the design documenation for this project.
